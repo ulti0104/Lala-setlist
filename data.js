@@ -2762,6 +2762,27 @@ window.liveData = [
   ],
   setlistEncore: [
 ]
+},
+{
+  id: "2026-11-29-tokyo",
+  date: "2026-11-29",
+  title: "革命ロジック2026",
+  venue: "MOSAiC",
+  city: "東京",
+  note: "",
+  image: "images/20261129.jpg",
+  attended: true,
+  setlistMain: [
+"死にものぐるいで恋をしていた",
+"崖っぷちガール",
+"生きてるだけでいい",
+"嘘、やっぱ好きです。",
+"泣いてばっかだったな",
+"Jealousy"
+  ],
+  setlistEncore: [
+]
 }
+
 
 ];
