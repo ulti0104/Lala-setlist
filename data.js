@@ -2770,7 +2770,7 @@ window.liveData = [
   venue: "MOSAiC",
   city: "東京",
   note: "",
-  image: "images/20261129.jpg",
+  image: "images/20261129a.jpg",
   attended: true,
   setlistMain: [
 "死にものぐるいで恋をしていた",
