@@ -2782,6 +2782,26 @@ window.liveData = [
   ],
   setlistEncore: [
 ]
+},
+{
+  id: "2026-12-05-tokyo",
+  date: "2026-12-05",
+  title: "下北沢にて'26",
+  venue: "下北沢 ReG",
+  city: "東京",
+  note: "",
+  image: "images/20261205.JPG",
+  attended: true,
+  setlistMain: [
+"サーチライト",
+"メンヘラブストーリー",
+"マフラー",
+"泣いてばっかだったな",
+"死にものぐるいで恋をしていた",
+"本当に無駄な恋"
+  ],
+  setlistEncore: [
+]
 }
 
 
