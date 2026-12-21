@@ -2803,6 +2803,41 @@ window.liveData = [
   ],
   setlistEncore: [
 ]
+},
+{
+  id: "2026-12-21-tokyo",
+  date: "2026-12-21",
+  title: "Lala ONEMAN LIVE 2026  -3-three-",
+  venue: "代官山SPACE ODD",
+  city: "東京",
+  note: "",
+  image: "images/three.jpg",
+  attended: true,
+  setlistMain: [
+
+"Mellow",
+"理不尽サーカス",
+"メンヘラブストーリー",
+"浮気相手さんへ",
+"NEVER MIND!!!",
+"キーホルダー",
+"君と同じになりたくて",
+"泣いてばっかだったな",
+"死にものぐるいで恋をしていた",
+"はたち。",
+"別れのキスで",
+"Find me Find you",
+"Twinkling",
+"Jealousy",
+"本当に無駄な恋",
+"ほろ酔い",
+"愛してるの読み方",
+"Monster"
+  ],
+  setlistEncore: [
+"君を泣かせたい",
+"夜明けまで"
+]
 }
 
 
