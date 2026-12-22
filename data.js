@@ -2814,7 +2814,6 @@ window.liveData = [
   image: "images/three.jpg",
   attended: true,
   setlistMain: [
-
 "Mellow",
 "理不尽サーカス",
 "メンヘラブストーリー",
@@ -2837,6 +2836,26 @@ window.liveData = [
   setlistEncore: [
 "君を泣かせたい",
 "夜明けまで"
+]
+},
+{
+  id: "2026-12-22-osaka",
+  date: "2026-12-22",
+  title: "LIVE SQUARE 2nd LINE presents RED HOME PARTY -2026- Day.1",
+  venue: "LIVE SQUARE 2nd LINE",
+  city: "大阪",
+  note: "",
+  image: "images/20261222.jpg",
+  attended: false,
+  setlistMain: [
+"死にものぐるいで恋をしていた",
+"マフラー",
+"泣いてばっかだったな",
+"Twinkling",
+"英雄になりたい",
+"本当に無駄な恋"
+  ],
+  setlistEncore: [
 ]
 }
 
